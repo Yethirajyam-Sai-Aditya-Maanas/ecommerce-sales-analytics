@@ -1,8 +1,5 @@
 # E-Commerce Sales & Customer Retention Analytics
 
-### [View Interactive Dashboard](URL_TO_YOUR_PUBLISHED_POWER_BI_DASHBOARD)
-
-![Dashboard Screenshot](./visuals/dashboard_screenshot.png)
 
 ## 📝 Introduction
 
